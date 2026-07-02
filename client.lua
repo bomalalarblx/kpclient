@@ -616,6 +616,7 @@ end
 -- UI (Fluent) creation
 local window = Library:CreateWindow({
 	Title = "KP Client",
+	TabWidth = 120,
 	Size = UDim2.fromOffset(480, 360),
 	TabWidth = 160,
 	Acrylic = false,
